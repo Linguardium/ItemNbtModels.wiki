@@ -17,7 +17,7 @@ sample model json:
     {
       "nbt": [
         {
-          "eval": "Nbt.Number(\"Damage\") > 1 && Nbt.Number(\"Damage\") < 4"
+          "eval": "Nbt.Number('Damage') > 1 && Nbt.Number('Damage') < 4"
         }
       ],
       "model": "item/fishing_rod"
@@ -25,7 +25,7 @@ sample model json:
     {
       "nbt": [
         {
-          "eval": "Nbt.Text(\"display.Name\").includes(\"BALL\")"
+          "eval": "Nbt.Text('display.Name').contains('BALL')"
         }
       ],
       "model": "item/slime_ball"
@@ -33,7 +33,7 @@ sample model json:
     {
       "nbt": [
         {
-          "eval": "Nbt.Enchantment(\"efficiency\") > 3"
+          "eval": "Nbt.Enchantment('efficiency') > 3"
         }
       ],
       "model": "item/diamond_pickaxe"
